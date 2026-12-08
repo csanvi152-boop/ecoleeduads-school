@@ -1,0 +1,7 @@
+# robots.txt for Ecoleeduads Public School
+# Replace https://www.example.com/ with your live production domain before deployment.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://www.example.com/sitemap.xml
